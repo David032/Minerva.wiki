@@ -1,0 +1,6 @@
+[Home](Home)
+[Architecture](architecture)
+[Development](development)
+[Features](features)
+[Technology stack](technology-stack)
+[Additional reference](reference)
